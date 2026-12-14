@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+# I'm Rocco, an engineering student based in Knoxville, Tennessee. 
+
+# I am learning how to code with Python and plan on using it to simulate nuclear reactors nuclear physics.
 <!--
 **roccomalatesta/roccomalatesta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
